@@ -18,6 +18,7 @@ Welcome to the RoadArch Wiki — the documentation hub for building, installing,
 - [OBD Telemetry](./OBD-Telemetry) – OBDLink MX+ pairing + real-time car data
 - [Cameras & Vision](./Cameras-and-Vision) – multi-camera setup, encoding, Jetson acceleration
 - [GPS & Sensors](./GPS-and-Sensors) – GNSS, IMU, CAN bus integration
+- [Active Suspension](https://github.com/malibuw/roadarch/blob/main/docs/active-suspension.md)
 
 ---
 
